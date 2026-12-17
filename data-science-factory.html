@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Data Science Factory</title>
+  <meta name="description" content="What the software factory idea looks like when the thing you ship is a model.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="home" href="../index.html">aashisky</a>
+    <nav><a href="../index.html">All posts</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <article>
+    <h1>The Data Science Factory</h1>
+    <div class="date">17 Dec 2026 · follow-up to <a href="software-factory.html">The Software Factory</a></div>
+
+    <p>Almost every data team has one model that only one person knows how to retrain. It lives in a notebook. The notebook reads a CSV from somebody's laptop. Everyone hopes that person never takes a long holiday.</p>
+
+    <p>In <a href="software-factory.html">the last post</a> I argued that software teams need a factory: templates, one pipeline, and checks on every change. Data science needs the same thing. It's just harder, because more things move.</p>
+
+    <h2>What makes it harder</h2>
+
+    <p>With normal software, the same code gives you the same program. With a model, the same code trained on next month's data gives you a different model. So the data has to be versioned as carefully as the code, or you can't explain what you shipped.</p>
+
+    <p>Tests are fuzzier too. You can't assert that the output equals 42. You check that accuracy stays above a line, that predictions look the same across groups of users, that nothing strange happened to the input distribution.</p>
+
+    <p>And models get worse on their own. The world changes, the data drifts, and a model that was fine in March is quietly wrong by September. Shipping it isn't the end of the job.</p>
+
+    <h2>What the factory looks like</h2>
+
+    <p>It's the same shape as the software version, with a few extra stations. Data comes in through a pipeline that validates it and records which version was used. Every experiment gets logged, including the ones that failed, because "we tried that already" is only useful if someone can find it. Models go into a registry before they go anywhere near production. And once they're live, something is watching them.</p>
+
+    <p>There's also a governance piece that's easy to skip and painful to add later. If a model makes decisions about people, someone will eventually ask how it was trained, on what data, and who approved it. The factory should be able to answer that without an archaeology project.</p>
+
+    <h2>Starting small</h2>
+
+    <p>Take the model that only one person can retrain. Put its data under version control. Write down the bar it has to clear before release. Put a basic monitor on it in production.</p>
+
+    <p>Once that one model can be rebuilt by someone else, you've got the start of a factory. Then do the next one.</p>
+
+    <p class="note">Start with <a href="software-factory.html">The Software Factory</a> if you haven't read it.</p>
+  </article>
+</main>
+
+<footer><div class="wrap"><a href="../index.html">← All posts</a></div></footer>
+
+</body>
+</html>

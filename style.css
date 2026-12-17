@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  background: #fffefb;
+  color: #222;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.wrap {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 0 22px;
+}
+
+header {
+  padding: 28px 0 0;
+  margin-bottom: 56px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  font-size: 15px;
+}
+header .wrap { display: flex; justify-content: space-between; }
+header a { color: #222; text-decoration: none; }
+header a.home { font-weight: 600; }
+header nav a { margin-left: 18px; color: #666; }
+header nav a:hover { color: #222; }
+
+a { color: #1a5fb4; }
+a:hover { color: #0d3d7a; }
+
+h1 { font-size: 30px; line-height: 1.25; margin: 0 0 6px; letter-spacing: -0.01em; }
+h2 { font-size: 20px; margin: 40px 0 6px; }
+
+.date {
+  color: #777;
+  font-size: 15px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  margin-bottom: 34px;
+}
+
+p { margin: 0 0 20px; }
+
+.note {
+  margin-top: 44px;
+  padding-top: 20px;
+  border-top: 1px solid #e6e3dc;
+  color: #555;
+}
+
+/* Home page */
+.intro { color: #555; margin-bottom: 40px; }
+.posts { list-style: none; padding: 0; margin: 0; }
+.posts li { margin-bottom: 22px; }
+.posts .d {
+  display: block;
+  color: #888;
+  font-size: 14px;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+.posts a { font-size: 19px; }
+.posts .follow { margin: 4px 0 0 20px; font-size: 16px; color: #666; }
+.posts .follow a { font-size: 16px; }
+
+footer {
+  margin: 80px 0 40px;
+  font-size: 14px;
+  color: #999;
+  font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  body { background: #161616; color: #ddd; }
+  header a, header a.home { color: #ddd; }
+  header nav a { color: #999; }
+  a { color: #7fb2f0; }
+  a:hover { color: #a9cbf5; }
+  .intro, blockquote, .note, .posts .follow { color: #aaa; }
+  @media (max-width: 600px) {
+  body { font-size: 17px; }
+  h1 { font-size: 26px; }
+}

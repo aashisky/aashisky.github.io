@@ -5,7 +5,6 @@ date: 2026-12-19 17:15:00 +0530
 description: "A dark software factory is where AI agents write, test and ship code that no person reads. Here's how it works, who's trying it, and where I land."
 image: /assets/images/dark-software-factory/social.png
 tags: [ai, devops, software]
-parent: software-factory
 ---
 
 A dark software factory is a setup where AI agents write, test and ship code that no person ever reads. In 2026 a few companies started running them for real. At the end of my [software factory post]({{ "/software-factory.html" | relative_url }}) I asked if AI-written code needs extra checks. This is what I found.

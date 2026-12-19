@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 300" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="680" height="300" fill="#161616"/>
+  <g font-size="13" fill="#9a9a9a">
+    <text x="20" y="40">Microsoft says</text>
+    <text x="20" y="200">What I do</text>
+  </g>
+  <g fill="none" stroke="#d4d4d4" stroke-width="1.5">
+    <rect x="20" y="56" width="200" height="64" rx="6"/>
+    <rect x="240" y="56" width="200" height="64" rx="6"/>
+    <rect x="460" y="56" width="200" height="64" rx="6"/>
+  </g>
+  <g fill="none" stroke="#8db8e8" stroke-width="2">
+    <rect x="20" y="216" width="200" height="64" rx="6"/>
+    <rect x="240" y="216" width="200" height="64" rx="6"/>
+    <rect x="460" y="216" width="200" height="64" rx="6"/>
+  </g>
+  <g stroke="#9a9a9a" stroke-width="1.5" fill="none">
+    <path d="M120 128 V200"/><path d="M114 192 L120 202 L126 192"/>
+    <path d="M340 128 V200"/><path d="M334 192 L340 202 L346 192"/>
+    <path d="M560 128 V200"/><path d="M554 192 L560 202 L566 192"/>
+  </g>
+  <g font-size="16" fill="#f0f0f0" text-anchor="middle">
+    <text x="120" y="94">Human ambition</text>
+    <text x="340" y="94">Intelligence</text>
+    <text x="560" y="94">Trust</text>
+  </g>
+  <g font-size="15" fill="#d4d4d4" text-anchor="middle">
+    <text x="120" y="254">Start with my goal</text>
+    <text x="340" y="254">Keep my own notes</text>
+    <text x="560" y="254">Check before I rely on it</text>
+  </g>
+</svg>

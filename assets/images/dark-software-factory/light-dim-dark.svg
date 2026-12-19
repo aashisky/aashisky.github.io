@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 330" font-family="-apple-system, &quot;Segoe UI&quot;, Roboto, Arial, sans-serif">
+<rect width="680" height="330" fill="#161616"/>
+<text x="4" y="58.0" fill="#f0f0f0" font-size="16" font-weight="600">Light</text>
+<rect x="90" y="30" width="98" height="46" rx="5" fill="#8db8e8"/>
+<text x="139.0" y="58.0" fill="#161616" font-size="15" text-anchor="middle">Spec</text>
+<path d="M192 53.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M204 53.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="208" y="30" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="257.0" y="58.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Code</text>
+<path d="M310 53.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M322 53.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="326" y="30" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="375.0" y="58.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Test</text>
+<path d="M428 53.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M440 53.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="444" y="30" width="98" height="46" rx="5" fill="#8db8e8"/>
+<text x="493.0" y="58.0" fill="#161616" font-size="15" text-anchor="middle">Review</text>
+<path d="M546 53.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M558 53.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="562" y="30" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="611.0" y="58.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Ship</text>
+<text x="4" y="140.0" fill="#f0f0f0" font-size="16" font-weight="600">Dim</text>
+<rect x="90" y="112" width="98" height="46" rx="5" fill="#8db8e8"/>
+<text x="139.0" y="140.0" fill="#161616" font-size="15" text-anchor="middle">Spec</text>
+<path d="M192 135.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M204 135.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="208" y="112" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="257.0" y="140.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Code</text>
+<path d="M310 135.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M322 135.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="326" y="112" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="375.0" y="140.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Test</text>
+<path d="M428 135.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M440 135.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="444" y="112" width="98" height="46" rx="5" fill="none" stroke="#8db8e8" stroke-width="2" stroke-dasharray="6 4"/>
+<text x="493.0" y="140.0" fill="#8db8e8" font-size="15" text-anchor="middle">Review</text>
+<path d="M546 135.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M558 135.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="562" y="112" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="611.0" y="140.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Ship</text>
+<text x="4" y="222.0" fill="#f0f0f0" font-size="16" font-weight="600">Dark</text>
+<rect x="90" y="194" width="98" height="46" rx="5" fill="#8db8e8"/>
+<text x="139.0" y="222.0" fill="#161616" font-size="15" text-anchor="middle">Spec</text>
+<path d="M192 217.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M204 217.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="208" y="194" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="257.0" y="222.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Code</text>
+<path d="M310 217.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M322 217.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="326" y="194" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="375.0" y="222.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Test</text>
+<path d="M428 217.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M440 217.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="444" y="194" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="493.0" y="222.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Review</text>
+<path d="M546 217.0 h12" stroke="#9a9a9a" stroke-width="1.5"/><path d="M558 217.0 l-5 -4 v8 z" fill="#9a9a9a"/>
+<rect x="562" y="194" width="98" height="46" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="611.0" y="222.0" fill="#d4d4d4" font-size="15" text-anchor="middle">Ship</text>
+<rect x="90" y="290" width="22" height="16" rx="3" fill="#8db8e8"/><text x="120" y="303" fill="#d4d4d4" font-size="14">A person does this</text>
+<rect x="260" y="290" width="22" height="16" rx="3" fill="none" stroke="#8db8e8" stroke-width="2" stroke-dasharray="4 3"/><text x="290" y="303" fill="#d4d4d4" font-size="14">A person, risky changes only</text>
+<rect x="520" y="290" width="22" height="16" rx="3" fill="none" stroke="#9a9a9a" stroke-width="1.5"/><text x="550" y="303" fill="#d4d4d4" font-size="14">Agents do it</text>
+</svg>

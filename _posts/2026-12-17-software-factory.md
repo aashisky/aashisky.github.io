@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The Software Factory"
-date: 2026-12-17 11:00:00 +0530
+date: 2026-12-17 10:00:00 +0530
 ---
 
 When I first heard the phrase "software factory," I pictured rows of programmers typing in sync like machines. The real idea is much simpler than that, and a lot more useful.

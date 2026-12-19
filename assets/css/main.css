@@ -38,6 +38,8 @@ strong { color: #ececec; }
 .site-header a { color: #9a9a9a; text-decoration: none; }
 .site-header a:hover { color: #f0f0f0; }
 .site-header .site-name { color: #f0f0f0; font-weight: 600; }
+.site-header .site-name { display: inline-flex; align-items: center; gap: 8px; }
+.site-header .site-name .icon { display: block; }
 
 /* Home */
 .intro { margin-bottom: 20px; }

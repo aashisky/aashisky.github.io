@@ -1,0 +1,26 @@
+---
+layout: default
+---
+<section class="intro">
+  {{ content }}
+</section>
+
+<h2 class="list-heading">Posts</h2>
+<ul class="post-list">
+  {%- for post in site.posts -%}
+  {%- unless post.parent -%}
+  <li>
+    <span class="date">{{ post.date | date: "%-d %b %Y" }}</span>
+    <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+    {%- assign children = site.posts | where: "parent", post.slug -%}
+    {%- if children.size > 0 %}
+    <ul class="sub-posts">
+      {%- for child in children %}
+      <li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>
+      {%- endfor %}
+    </ul>
+    {%- endif %}
+  </li>
+  {%- endunless -%}
+  {%- endfor %}
+</ul>

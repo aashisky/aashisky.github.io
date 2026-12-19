@@ -2,7 +2,7 @@
 layout: home
 ---
 
-## Hey, I'm Aashi Singh!
+# Hey, I'm Aashi Singh!
 
 I'm currently pursuing a B.Tech in Data Science, with a growing interest in Artificial Intelligence, Data Science, Cybersecurity and emerging technologies.
 

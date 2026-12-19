@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<article>
+  {%- if page.parent -%}
+  {%- assign parent_post = site.posts | where: "slug", page.parent | first -%}
+  {%- if parent_post %}
+  <p class="part-of">Part of <a href="{{ parent_post.url | relative_url }}">{{ parent_post.title }}</a></p>
+  {%- endif -%}
+  {%- endif %}
+  <h1>{{ page.title }}</h1>
+  <p class="date">{{ page.date | date: "%-d %b %Y" }}</p>
+  {{ content }}
+</article>
+<p class="back"><a href="{{ '/' | relative_url }}">← All posts</a></p>

@@ -2,19 +2,8 @@ title: Aashi Singh
 description: Writing on AI, data science, cybersecurity and where technology is headed.
 github_username: aashisky
 
-theme: minima
-plugins:
-  - jekyll-feed
-  - jekyll-seo-tag
-
 # Keep post links short, e.g. /software-factory.html
 permalink: /:title.html
-
-# Show the first paragraph of each post on the home page
-show_excerpts: true
-
-minima:
-  date_format: "%-d %b %Y"
 
 exclude:
   - README.md

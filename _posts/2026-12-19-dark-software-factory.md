@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Dark software factories: should anyone read the code?"
-date: 2026-12-19 17:15:00 +0530
+date: 2026-12-18 17:15:00 +0530
 description: "A dark software factory is where AI agents write, test and ship code that no person reads. Here's how it works, who's trying it, and where I land."
 image: /assets/images/dark-software-factory/social.png
 tags: [ai, devops, software]

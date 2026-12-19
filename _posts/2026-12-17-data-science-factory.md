@@ -2,7 +2,6 @@
 layout: post
 title: "The Data Science Factory"
 date: 2026-12-17 10:00:00 +0530
-parent: software-factory
 ---
 
 In my [last post]({{ "/software-factory.html" | relative_url }}) I wrote about the software factory, an assembly line that checks and releases code automatically. When I started reading about how this works for machine learning, I realised it gets a lot trickier.

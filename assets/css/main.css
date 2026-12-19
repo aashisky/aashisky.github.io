@@ -40,6 +40,8 @@ strong { color: #ececec; }
 .site-header .site-name { color: #f0f0f0; font-weight: 600; }
 .site-header .site-name { display: inline-flex; align-items: center; gap: 8px; }
 .site-header .site-name .icon { display: block; }
+.site-header .site-brand { display: flex; align-items: center; gap: 8px; }
+.site-header .site-tagline { color: #f0f0f0; font-weight: 600; }
 
 /* Home */
 .intro { margin-bottom: 20px; }

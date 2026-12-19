@@ -4,88 +4,56 @@ title: "The Data Science Factory"
 date: 2026-12-17 10:00:00 +0530
 ---
 
-In my [last post]({{ "/software-factory.html" | relative_url }}) I wrote about the software factory, the idea of turning the steps of shipping code into an automated pipeline. When I started reading about how the same idea works for machine learning, I realised it gets a lot more complicated.
+In my [last post]({{ "/software-factory.html" | relative_url }}) I wrote about the software factory, an assembly line that checks and releases code automatically. When I started reading about how this works for machine learning, I realised it gets a lot trickier.
 
-In normal software, if you run the same code twice you get the same program. In machine learning, the result depends on the code and also on the data. Change the data and you get a different model, even if you didn't touch a single line of code.
+## First, what's a model?
 
-## The famous small box
+A normal program follows rules a person wrote. A machine learning **model** works differently. Instead of being given rules, it learns patterns from lots of examples. That collection of examples is called **data**.
 
-In 2015, a group of engineers at Google published a paper called "Hidden Technical Debt in Machine Learning Systems." It has a diagram that a lot of people in the field know well. In the middle is a tiny box labelled "ML Code." Around it are much bigger boxes for things like data collection, data checks, feature extraction, serving and monitoring.
+A spam filter is a good example. Nobody writes a rule for every spam email. Instead, the model is shown thousands of emails labelled "spam" or "not spam," and it learns to tell them apart. The learning step is called **training**.
 
-The diagram makes a simple point. The model is only a small part of a real ML system. Most of the work, and most of the things that break, sit in the parts around it. The paper calls this hidden technical debt, because these problems pile up quietly until they become expensive to fix.
+## Why it's trickier than normal software
 
-## What makes it harder
+With a normal program, the same code always gives you the same result. With a model, the result depends on the code and also on the data it learned from. Change the data and you get a different model, even if nobody touched the code.
 
-Data changes over time. New rows come in, old ones get corrected, and someone fixes a bug in how a column is calculated. If you don't record which version of the data trained a model, you can't explain or repeat that model later.
+That leads to three problems.
 
-Tests work differently too. You can't check that a model returns exactly 42. You check that accuracy stays above a set level, or that the incoming data still looks like the data the model was trained on.
+**The data keeps changing.** New examples come in, and old mistakes get fixed. If you don't keep a record of exactly which data trained a model, you can't explain how it was made or build it again later.
 
-And models get worse on their own. This is called drift. A model that predicts customer behaviour well in January can slowly get worse as people's habits change, even though nobody touched it.
+**Checking is about "good enough."** You can't check that a spam filter is perfect. Instead you check that it gets, say, 98% of emails right, and that it hasn't suddenly got worse.
 
-## The pipeline for models
+**Models get worse on their own.** Spammers keep changing their tricks. A filter that worked well in January slowly starts missing spam by June, even though nobody changed it. This slow slide is called **drift**.
 
-The pipeline has the same shape as the software one, with a few extra stations:
+## The small box
 
-```
-new data → validate → train → evaluate → register → deploy → monitor
-```
+In 2015, a group of engineers at Google wrote a well-known paper about this. It has a diagram with a tiny box in the middle labelled "ML Code," which is the learning part. Around it are much bigger boxes for everything else: collecting data, checking data, sending out predictions, and watching how the model behaves.
 
-The big difference comes after the last step. When monitoring spots a drop in performance, the pipeline runs again on fresh data and produces a new model.
+Their point was simple. The model is only a small part of the whole system. Most of the work, and most of the things that go wrong, sit in the parts around it.
 
-Google's MLOps guide describes three levels of how mature this setup is. At level 0, everything is manual. Someone trains a model in a notebook and hands the file over to be deployed. At level 1, training is automated, so the model can retrain on new data without anyone running it by hand. At level 2, the pipeline itself is built, tested and deployed with CI/CD, just like normal software. Most student projects sit at level 0, and that's fine. The useful part is knowing what the next step looks like.
+## The assembly line for models
 
-## Tools for each job
+A data science factory is the same idea as a software factory, with a few extra stations:
 
-- **DVC** (Data Version Control) tracks datasets alongside your Git repo, so you always know which data trained which model.
-- **MLflow** records experiments: the settings you used, the scores you got, and the model files.
-- **Feast** is a feature store, a shared place to keep model inputs so different models can reuse them.
-- **Evidently** checks for data drift and model quality once a model is live.
+1. **Collect** new data.
+2. **Check** that the data looks right and nothing is missing or broken.
+3. **Train** the model on it.
+4. **Score** the model to see how often it gets things right.
+5. **Save** it with a label, so you always know which version is which.
+6. **Release** it so people can use it.
+7. **Watch** it. When the score starts dropping, the line runs again with fresh data.
 
-## A small example
+That last step is the big difference. A software release is mostly done once it ships. A model needs looking after for as long as it's in use.
 
-This is what experiment tracking looks like with MLflow. You wrap your training code in a run, and it logs everything you need to compare results later:
+## Three levels
 
-```python
-import mlflow
-from sklearn.ensemble import RandomForestClassifier
-from sklearn.metrics import accuracy_score
+Google describes three levels of how grown-up this setup can be. At the first level, everything is done by hand. Someone trains a model on their laptop and passes the file along. At the second level, retraining happens automatically when new data arrives. At the third, the whole assembly line itself is automated and checked, just like a software factory.
 
-with mlflow.start_run():
-    model = RandomForestClassifier(n_estimators=200, max_depth=8)
-    model.fit(X_train, y_train)
-    acc = accuracy_score(y_test, model.predict(X_test))
-
-    mlflow.log_param("n_estimators", 200)
-    mlflow.log_param("max_depth", 8)
-    mlflow.log_metric("accuracy", acc)
-    mlflow.sklearn.log_model(model, "model")
-```
-
-Run it a few times with different settings and MLflow gives you a table of every attempt. No more files called `model_final_v3_really_final.pkl`.
-
-Versioning the dataset with DVC takes a few commands:
-
-```bash
-dvc add data/train.csv
-git add data/train.csv.dvc data/.gitignore
-git commit -m "Track training data with DVC"
-```
-
-Git now stores a small file that points to the exact version of the data, while the data itself lives somewhere better suited to large files.
+Most student projects sit at the first level, and that's completely fine. The useful part is knowing what the next step looks like.
 
 ## Why it matters
 
-When a model makes decisions about real people, like who gets a loan or which job applications get shortlisted, people will eventually ask how it was trained and on what data. A data science factory makes that question much easier to answer, because every dataset, experiment and model version is already on record.
+Models now help decide things that affect real people, like who gets a loan or which job applications get shortlisted. Sooner or later someone will ask how a model was trained and what data it learned from. A data science factory keeps a record of all of that, so the answer is easy to find.
 
 ## Wrapping up
 
-The software factory is about the path code takes to users. The data science factory adds two more things to track, the data and the model, and both keep changing after you ship. Moving from level 0 to level 1 is a good goal for anyone starting out, and tools like DVC and MLflow make the first step pretty approachable.
-
-## References
-
-1. D. Sculley et al., [Hidden Technical Debt in Machine Learning Systems](https://papers.nips.cc/paper/5656-hidden-technical-debt-in-machine-learning-systems), NeurIPS 2015
-2. Google Cloud, [MLOps: Continuous delivery and automation pipelines in machine learning](https://docs.cloud.google.com/architecture/mlops-continuous-delivery-and-automation-pipelines-in-machine-learning)
-3. [DVC](https://dvc.org)
-4. [MLflow](https://mlflow.org)
-5. [Feast](https://feast.dev)
-6. [Evidently](https://www.evidentlyai.com)
+The software factory is about getting code to people safely. The data science factory adds two more things to look after, the data and the model, and both keep changing even after you ship. Getting from "done by hand" to "retrains on its own" is a great first goal for anyone starting out.

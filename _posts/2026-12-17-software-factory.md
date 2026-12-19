@@ -4,87 +4,63 @@ title: "The Software Factory"
 date: 2026-12-17 11:00:00 +0530
 ---
 
-When I first read the phrase "software factory," I pictured rows of programmers typing in sync like machines. The real idea is much more practical than that, and a lot more interesting.
+When I first heard the phrase "software factory," I pictured rows of programmers typing in sync like machines. The real idea is much simpler than that, and a lot more useful.
 
-A software factory is a setup that lets a team take code from a laptop to real users the same way every time. The steps are written down, automated, and checked by machines, so the process doesn't depend on one person who remembers how everything works.
+Think about the last time an app on your phone updated. Someone wrote new code, checked that it worked, and sent it out to millions of phones. Developers call that last part "shipping" or "releasing." Doing it right every single time is harder than it sounds.
 
-The term got popular partly because of the US Air Force. In 2017 it set up a team called Kessel Run to build its own software the way tech companies do, and it described that team as a software factory. Other military units copied the model, and the idea has spread well beyond the military since then.
+## The problem
 
-## Why bother?
+Picture a small team making an app. To release an update, one person packages the app on their own laptop. Another person clicks through it to make sure nothing is broken. A third person uploads it to the company's servers late at night.
 
-Imagine a small team shipping an app. To release an update, one person builds it on their own machine, another runs a few tests by hand, and someone uploads it to the server late at night. This works fine until the person who knows the steps is on leave, or a test gets skipped because everyone is in a hurry.
+This works fine until the person who knows the steps goes on leave. Or until someone skips a check because everyone is in a hurry, and a broken update reaches users.
 
-A software factory fixes this by turning those steps into a pipeline. Every change goes through the same path, and a computer does the boring parts.
+## The idea
 
-## What the pipeline looks like
+A software factory turns those steps into an assembly line that a computer runs. Every change goes through the same stations, in the same order, every time. Developers call this line a **pipeline**.
 
-In its simplest form, it looks something like this:
+A simple pipeline has these stations:
 
-```
-push code → build → run tests → security scan → deploy → monitor
-```
+1. **Build.** The code gets turned into an app that can actually run.
+2. **Test.** The computer runs lots of small automatic checks. A test is a tiny program that checks one thing, like "does the login button actually log you in?"
+3. **Security check.** The computer looks for known weak spots that hackers could use.
+4. **Release.** The new version goes out to users.
+5. **Watch.** After release, the computer keeps an eye out for errors or slowdowns.
 
-Each step is a gate. If the tests fail, the change stops there and never reaches users. If the security scan finds a library with a known vulnerability, the same thing happens.
+If any station fails, the change stops right there and never reaches users. It's like a factory pulling a faulty part off the line before it gets packed.
 
-This is usually called CI/CD. CI stands for continuous integration, which means every change gets built and tested automatically. CD stands for continuous delivery, which means anything that passes the checks can be released quickly and safely.
+You might hear developers call this "CI/CD." It's short for continuous integration and continuous delivery, which just means every change gets checked and released automatically.
 
-## A tiny example
+## Where the name came from
 
-You don't need a big company to try this. GitHub has a free tool called GitHub Actions. If you save this file in a repo as `.github/workflows/ci.yml`, GitHub will run your Python tests every time you push code:
-
-```yaml
-name: ci
-on: [push]
-
-jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install -r requirements.txt
-      - run: pytest
-```
-
-That's about a dozen lines, and it already means broken code can't slip in without someone noticing. Real factories add more steps on top, like building a Docker image, scanning dependencies and deploying to a cloud server. The basic idea stays the same.
+The term got popular partly because of the US Air Force. In 2017 it set up a team called Kessel Run to build its own software the way tech companies do, and it called that team a software factory. Since then the idea has spread to companies of every size.
 
 ## The other parts of a factory
 
-The pipeline is the centre, but a couple of other pieces usually come with it.
+The pipeline is the heart of it, but a couple of other things usually come along.
 
-One is templates. New projects start from a ready-made starter that already has tests, logging and the pipeline set up, so nobody builds that from scratch each time. Spotify built a tool called Backstage to manage this kind of thing and later made it open source.
+One is starter kits. Every new project starts from a ready-made setup that already has the pipeline and the checks built in, so nobody has to set it all up from scratch.
 
-Another is infrastructure as code. Instead of clicking around a cloud dashboard to create servers, teams describe their servers in files, often using a tool called Terraform. The servers can then be rebuilt exactly, and any change to them can be reviewed like normal code.
+Another is writing the servers down. Instead of setting up computers by hand, teams write a description of what they need, like a recipe, and a tool builds it for them. That way the setup comes out exactly the same every time.
 
 ## How do you know it's working?
 
-This was the part I found most useful. Google's DORA research team has studied software teams for years and picked out four numbers that separate strong teams from weak ones:
+This was the part I found most interesting. Researchers at Google studied thousands of software teams and found four simple things worth measuring:
 
-- **Deployment frequency:** how often you release to users.
-- **Lead time for changes:** how long a change takes to go from a commit to production.
-- **Change failure rate:** what share of releases cause a problem.
-- **Time to restore:** how quickly you recover when something breaks.
+- How often the team releases updates.
+- How long a change takes to reach users.
+- How often a release breaks something.
+- How quickly the team fixes things when they break.
 
-The first two measure speed and the last two measure stability. What surprised me is that the best teams do well on both, so going fast doesn't have to mean breaking things. DORA added a fifth metric in 2024, called deployment rework rate, but the original four are still where most teams start.
+The first two are about speed. The last two are about stability. What surprised me is that the best teams do well on both. Going fast doesn't have to mean breaking things, as long as the checks are good.
 
 ## Where AI fits in
 
-AI coding tools can now write code, write tests and even review pull requests. You might think that makes a pipeline less important. I think it makes it more important. If code gets written faster, more of it flows through the same pipeline, and the automated checks become the main thing standing between a mistake and real users.
+AI tools can now write code on their own. You might think that makes all this checking less important. I think it makes it more important. If code gets written faster, more of it goes down the same assembly line, and the automatic checks become the main thing standing between a mistake and real users.
 
-It also raises questions a factory has to answer. Should AI-written code go through extra checks? Who is responsible when it breaks? How do you keep a record of what the AI changed? Nobody has fully settled these yet, and I want to write more about them later.
+It also raises new questions. Should code written by AI get extra checks? Who is responsible when it breaks? Nobody has fully answered these yet, and I want to write more about them later.
 
 ## Wrapping up
 
-A software factory sounds like a big corporate idea. Underneath, it's a pipeline, a few templates, and four numbers to keep an eye on. Even a student project on GitHub can have a small version of one.
+A software factory sounds like a big company thing. Underneath, it's just an assembly line for code, a few starter kits, and four numbers to keep an eye on. Even a student project can have a small version of one.
 
-Data science adds its own twist to all this, because data and models keep changing in ways code doesn't. I wrote about that in [The Data Science Factory]({{ "/data-science-factory.html" | relative_url }}).
-
-## References
-
-1. DORA, [DORA's software delivery performance metrics](https://dora.dev/guides/dora-metrics-four-keys/)
-2. MIT Mission Innovation, [Kessel Run: An Innovation Opportunity for the U.S. Air Force](https://innovation.mit.edu/assets/Kessel-Run.pdf) (2021)
-3. [GitHub Actions documentation](https://docs.github.com/en/actions)
-4. [Backstage](https://backstage.io)
-5. [Terraform](https://developer.hashicorp.com/terraform)
+Things get more interesting when the thing you're shipping learns from data. I wrote about that in [The Data Science Factory]({{ "/data-science-factory.html" | relative_url }}).

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 400" width="680" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="680" height="400" fill="#161616"/>
+  <text x="40" y="40" fill="#9a9a9a" font-size="14">Layer of the AI industry</text>
+  <text x="400" y="40" fill="#9a9a9a" font-size="14">Market structure from my syllabus</text>
+  <!-- apps -->
+  <rect x="40" y="60" width="600" height="90" rx="6" fill="none" stroke="#d4d4d4" stroke-width="1.5"/>
+  <text x="60" y="98" fill="#f0f0f0" font-size="16" font-weight="600">Apps built on AI</text>
+  <text x="60" y="122" fill="#9a9a9a" font-size="14">many firms, easy to enter</text>
+  <text x="400" y="98" fill="#d4d4d4" font-size="16">Monopolistic competition</text>
+  <text x="400" y="122" fill="#9a9a9a" font-size="14">profits competed away long run</text>
+  <!-- models -->
+  <rect x="40" y="165" width="600" height="90" rx="6" fill="none" stroke="#8db8e8" stroke-width="2"/>
+  <text x="60" y="203" fill="#f0f0f0" font-size="16" font-weight="600">Model makers</text>
+  <text x="60" y="227" fill="#9a9a9a" font-size="14">a few big labs</text>
+  <text x="400" y="203" fill="#8db8e8" font-size="16">Oligopoly</text>
+  <text x="400" y="227" fill="#9a9a9a" font-size="14">price wars, like Bertrand</text>
+  <!-- chips -->
+  <rect x="40" y="270" width="600" height="90" rx="6" fill="none" stroke="#d4d4d4" stroke-width="1.5"/>
+  <text x="60" y="308" fill="#f0f0f0" font-size="16" font-weight="600">Chips and data centres</text>
+  <text x="60" y="332" fill="#9a9a9a" font-size="14">huge fixed costs</text>
+  <text x="400" y="308" fill="#d4d4d4" font-size="16">Close to natural monopoly</text>
+  <text x="400" y="332" fill="#9a9a9a" font-size="14">ATC falls as firms grow</text>
+  <line x1="370" y1="70" x2="370" y2="350" stroke="#2a2a2a" stroke-width="1.5"/>
+  <text x="40" y="388" fill="#9a9a9a" font-size="13">Each layer is built on the one below it.</text>
+</svg>

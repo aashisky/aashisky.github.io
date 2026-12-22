@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 228" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>Employment change by level after AI adoption, Indian IT firms</title>
+<rect width="680" height="228" fill="#161616"/>
+<rect x="0" y="6" width="16" height="16" rx="3" fill="#8db8e8"/>
+<text x="24" y="20" fill="#d4d4d4" font-size="16" text-anchor="start" font-weight="400">Fell</text>
+<rect x="90" y="6" width="16" height="16" rx="3" fill="#3a3a3a"/>
+<text x="114" y="20" fill="#d4d4d4" font-size="16" text-anchor="start" font-weight="400">No change</text>
+<rect x="220" y="6" width="16" height="16" rx="3" fill="#9a9a9a"/>
+<text x="244" y="20" fill="#d4d4d4" font-size="16" text-anchor="start" font-weight="400">Rose</text>
+<text x="0" y="75" fill="#d4d4d4" font-size="17" text-anchor="start" font-weight="600">Entry level</text>
+<rect x="130.0" y="50" width="299.5" height="38" fill="#8db8e8"/>
+<text x="279.75" y="75" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">55%</text>
+<rect x="432.5" y="50" width="52.0" height="38" fill="#3a3a3a"/>
+<text x="458.5" y="75" fill="#f0f0f0" font-size="16" text-anchor="middle" font-weight="600">10%</text>
+<rect x="487.5" y="50" width="189.5" height="38" fill="#9a9a9a"/>
+<text x="582.25" y="75" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">35%</text>
+<text x="0" y="141" fill="#d4d4d4" font-size="17" text-anchor="start" font-weight="600">Mid level</text>
+<rect x="130.0" y="116" width="134.5" height="38" fill="#8db8e8"/>
+<text x="197.25" y="141" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">25%</text>
+<rect x="267.5" y="116" width="178.5" height="38" fill="#3a3a3a"/>
+<text x="356.75" y="141" fill="#f0f0f0" font-size="16" text-anchor="middle" font-weight="600">33%</text>
+<rect x="449.0" y="116" width="228.0" height="38" fill="#9a9a9a"/>
+<text x="563.0" y="141" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">42%</text>
+<text x="0" y="207" fill="#d4d4d4" font-size="17" text-anchor="start" font-weight="600">Senior level</text>
+<rect x="130.0" y="182" width="19.0" height="38" fill="#8db8e8"/>
+<text x="139.5" y="207" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">4</text>
+<rect x="152.0" y="182" width="448.0" height="38" fill="#3a3a3a"/>
+<text x="376.0" y="207" fill="#f0f0f0" font-size="16" text-anchor="middle" font-weight="600">82%</text>
+<rect x="603.0" y="182" width="74.0" height="38" fill="#9a9a9a"/>
+<text x="640.0" y="207" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">14%</text>
+</svg>

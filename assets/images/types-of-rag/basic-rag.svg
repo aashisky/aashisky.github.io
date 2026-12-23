@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 220" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>How basic RAG works</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a9a9a"/></marker><marker id="b" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#8db8e8"/></marker></defs>
+<rect width="680" height="220" fill="#161616"/>
+<text x="0" y="20" fill="#9a9a9a" font-size="16" text-anchor="start" font-weight="400">Before anyone asks</text>
+<rect x="1" y="34" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="71.0" y="59.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Your</text>
+<text x="71.0" y="79.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">documents</text>
+<path d="M146 63H175" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="180" y="34" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="250.0" y="59.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Cut into</text>
+<text x="250.0" y="79.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">chunks</text>
+<path d="M325 63H354" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="359" y="34" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="429.0" y="59.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Make</text>
+<text x="429.0" y="79.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">embeddings</text>
+<path d="M504 63H533" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="538" y="34" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="608.0" y="59.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Search</text>
+<text x="608.0" y="79.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">index</text>
+<text x="0" y="142" fill="#9a9a9a" font-size="16" text-anchor="start" font-weight="400">When someone asks</text>
+<rect x="1" y="156" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="71.0" y="191.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Question</text>
+<path d="M146 185H175" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="180" y="156" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="250.0" y="181.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Search</text>
+<text x="250.0" y="201.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">the index</text>
+<path d="M325 185H354" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="359" y="156" width="140" height="58" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="429.0" y="181.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Pick the</text>
+<text x="429.0" y="201.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">best chunks</text>
+<path d="M504 185H533" fill="none" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="538" y="156" width="140" height="58" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="608.0" y="181.0" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">Write</text>
+<text x="608.0" y="201.0" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">the answer</text>
+</svg>

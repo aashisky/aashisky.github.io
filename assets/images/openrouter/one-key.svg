@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 290" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>Going direct compared with using OpenRouter</title>
+<rect width="680" height="290" fill="#161616"/>
+<text x="1" y="20" fill="#9a9a9a" font-size="16" text-anchor="start" font-weight="400">Going direct</text>
+<text x="312" y="20" fill="#9a9a9a" font-size="16" text-anchor="start" font-weight="400">With OpenRouter</text>
+<rect x="1" y="116" width="84" height="44" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="43.0" y="143.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Your app</text>
+<path d="M85 138L160 60" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="160" y="40" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="210.0" y="65.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">OpenAI</text>
+<path d="M85 138L160 112" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="160" y="92" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="210.0" y="117.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Anthropic</text>
+<path d="M85 138L160 164" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="160" y="144" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="210.0" y="169.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Google</text>
+<path d="M85 138L160 216" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="160" y="196" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="210.0" y="221.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">DeepSeek</text>
+<path d="M286 8L286 280" stroke="#2a2a2a" stroke-width="1.5"/>
+<rect x="312" y="116" width="84" height="44" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="354.0" y="143.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Your app</text>
+<path d="M396 138L428 138" stroke="#8db8e8" stroke-width="1.5"/>
+<path d="M538 138L578 60" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="578" y="40" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="628.0" y="65.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">OpenAI</text>
+<path d="M538 138L578 112" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="578" y="92" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="628.0" y="117.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Anthropic</text>
+<path d="M538 138L578 164" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="578" y="144" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="628.0" y="169.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Google</text>
+<path d="M538 138L578 216" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="578" y="196" width="100" height="40" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="628.0" y="221.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">DeepSeek</text>
+<rect x="428" y="112" width="110" height="52" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="483.0" y="143.5" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">OpenRouter</text>
+<text x="1" y="272" fill="#d4d4d4" font-size="16" text-anchor="start" font-weight="400">4 keys, 4 bills</text>
+<text x="312" y="272" fill="#8db8e8" font-size="16" text-anchor="start" font-weight="400">1 key, 1 bill</text>
+</svg>

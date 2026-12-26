@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Understanding fundamentals of Intelligent System"
-date: 2026-12-26 19:35:00 +0530
+date: 2026-12-24 19:35:00 +0530
 description: "A five-part series on intelligent systems, from the basics to research level: agents, planning, symbolic AI, machine learning and neurosymbolic AI."
 tags: [ai, intelligent-systems]
 ---

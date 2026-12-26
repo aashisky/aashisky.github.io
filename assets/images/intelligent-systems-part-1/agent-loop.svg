@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 250" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>The loop between an agent and its environment</title>
+<rect width="680" height="250" fill="#161616"/>
+<rect x="1" y="20" width="250" height="210" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="126" y="50" fill="#f0f0f0" font-size="16" text-anchor="middle" font-weight="600">Agent</text>
+<rect x="31" y="76" width="190" height="54" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="126" y="108.5" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">Decides what to do</text>
+<rect x="31" y="156" width="190" height="44" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="126" y="183.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Goal</text>
+<path d="M126 156V136" stroke="#9a9a9a" stroke-width="1.5"/><path d="M121 145L126 136L131 145" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="449" y="20" width="230" height="210" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="564" y="50" fill="#f0f0f0" font-size="16" text-anchor="middle" font-weight="600">Environment</text>
+<text x="564" y="100" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">A room</text>
+<text x="564" y="136" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">A chess board</text>
+<text x="564" y="172" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">A city street</text>
+<path d="M251 90H441" fill="none" stroke="#9a9a9a" stroke-width="1.5"/><path d="M432 85L441 90L432 95" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="346" y="78" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Acts</text>
+<path d="M449 176H259" fill="none" stroke="#9a9a9a" stroke-width="1.5"/><path d="M268 171L259 176L268 181" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="354" y="164" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Senses</text>
+</svg>

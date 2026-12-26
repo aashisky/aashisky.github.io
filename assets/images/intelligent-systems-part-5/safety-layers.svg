@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 278" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<rect width="680" height="278" fill="#161616"/>
+<rect x="2" y="130" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="73.0" y="155.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Network</text>
+<text x="73.0" y="176.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">sees</text>
+<path d="M148 160L176 160M169 155L176 160L169 165" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="180" y="130" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="251.0" y="155.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Rules</text>
+<text x="251.0" y="176.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">decide</text>
+<path d="M326 160L354 160M347 155L354 160L347 165" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="358" y="130" width="142" height="60" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="429.0" y="155.0" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">Shield</text>
+<text x="429.0" y="176.0" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">blocks unsafe</text>
+<path d="M504 160L532 160M525 155L532 160L525 165" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="536" y="130" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="607.0" y="165.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Action</text>
+<rect x="180" y="14" width="498" height="46" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="429.0" y="42.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Person</text>
+<path d="M251 64L251 126M246 119L251 126L256 119" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<path d="M607 64L607 126M602 119L607 126L612 119" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="263" y="100" fill="#9a9a9a" font-size="15" text-anchor="start" font-weight="400">can override</text>
+<text x="595" y="100" fill="#9a9a9a" font-size="15" text-anchor="end" font-weight="400">can stop</text>
+<path d="M73.0 194L73.0 226M68.0 219L73.0 226L78.0 219" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<path d="M251.0 194L251.0 226M246.0 219L251.0 226L256.0 219" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<path d="M429.0 194L429.0 226M424.0 219L429.0 226L434.0 219" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<path d="M607.0 194L607.0 226M602.0 219L607.0 226L612.0 219" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="2" y="230" width="676" height="46" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="340.0" y="258.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Log: a record of every decision, so people can ask why</text>
+</svg>

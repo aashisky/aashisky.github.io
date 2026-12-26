@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 276" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<rect width="680" height="276" fill="#161616"/>
+<text x="73.0" y="22" fill="#9a9a9a" font-size="15" text-anchor="middle" font-weight="400">What's there</text>
+<text x="251.0" y="22" fill="#9a9a9a" font-size="15" text-anchor="middle" font-weight="400">Network reports</text>
+<text x="429.0" y="22" fill="#9a9a9a" font-size="15" text-anchor="middle" font-weight="400">Rule says</text>
+<text x="607.0" y="22" fill="#9a9a9a" font-size="15" text-anchor="middle" font-weight="400">Result</text>
+<text x="2" y="62" fill="#f0f0f0" font-size="16" text-anchor="start" font-weight="600">Normal car</text>
+<rect x="2" y="76" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="73.0" y="111.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">A person</text>
+<path d="M148 106L176 106M169 101L176 106L169 111" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="180" y="76" width="142" height="60" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="251.0" y="111.5" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">Red light</text>
+<path d="M326 106L354 106M347 101L354 106L347 111" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="358" y="76" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="429.0" y="101.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Stop for</text>
+<text x="429.0" y="122.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">red lights</text>
+<path d="M504 106L532 106M525 101L532 106L525 111" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="536" y="76" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="607.0" y="101.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Stops.</text>
+<text x="607.0" y="122.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Looks correct</text>
+<text x="2" y="190" fill="#f0f0f0" font-size="16" text-anchor="start" font-weight="600">Ambulance in an emergency</text>
+<rect x="2" y="204" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="73.0" y="239.5" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">A person</text>
+<path d="M148 234L176 234M169 229L176 234L169 239" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="180" y="204" width="142" height="60" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="251.0" y="239.5" fill="#161616" font-size="16" text-anchor="middle" font-weight="600">Red light</text>
+<path d="M326 234L354 234M347 229L354 234L347 239" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="358" y="204" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="429.0" y="229.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Ignore</text>
+<text x="429.0" y="250.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">red lights</text>
+<path d="M504 234L532 234M525 229L532 234L525 239" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<rect x="536" y="204" width="142" height="60" rx="5" fill="#161616" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="607.0" y="229.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Drives on.</text>
+<text x="607.0" y="250.0" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Dangerous</text>
+</svg>

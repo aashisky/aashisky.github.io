@@ -3,7 +3,7 @@ layout: post
 title: "How to build intelligent systems, Part 1: the basics"
 short_title: "Part 1: the basics"
 parent: understanding-fundamentals-of-intelligent-system
-date: 2026-12-26 19:30:00 +0530
+date: 2026-12-24 19:30:00 +0530
 description: "An intelligent system senses its surroundings, decides what to do and acts towards a goal. Part 1 covers agents, goals and environments."
 image: /assets/images/intelligent-systems-part-1/social.png
 tags: [ai, intelligent-systems, ai-agents]

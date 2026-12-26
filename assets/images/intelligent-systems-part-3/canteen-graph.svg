@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 310" width="680" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif" font-size="15">
+<title>Canteen knowledge graph</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#9a9a9a"/></marker><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8db8e8"/></marker></defs>
+<rect width="680" height="310" fill="#161616"/>
+<rect x="20" y="30" width="130" height="46" rx="5" fill="none" stroke="#d4d4d4" stroke-width="1.5"/><text x="85.0" y="58.0" text-anchor="middle" fill="#d4d4d4">Palak paneer</text>
+<rect x="275" y="30" width="130" height="46" rx="5" fill="none" stroke="#d4d4d4" stroke-width="1.5"/><text x="340.0" y="58.0" text-anchor="middle" fill="#d4d4d4">Paneer</text>
+<rect x="530" y="30" width="130" height="46" rx="5" fill="none" stroke="#d4d4d4" stroke-width="1.5"/><text x="595.0" y="58.0" text-anchor="middle" fill="#d4d4d4">Milk</text>
+<rect x="530" y="190" width="130" height="46" rx="5" fill="none" stroke="#d4d4d4" stroke-width="1.5"/><text x="595.0" y="218.0" text-anchor="middle" fill="#d4d4d4">Dairy</text>
+<rect x="20" y="190" width="130" height="46" rx="5" fill="none" stroke="#d4d4d4" stroke-width="1.5"/><text x="85.0" y="218.0" text-anchor="middle" fill="#d4d4d4">Meera</text>
+<line x1="150" y1="53" x2="273" y2="53" stroke="#9a9a9a" stroke-width="1.8" marker-end="url(#a)" />
+<text x="212" y="43" text-anchor="middle" fill="#9a9a9a" font-size="14">contains</text>
+<line x1="405" y1="53" x2="528" y2="53" stroke="#9a9a9a" stroke-width="1.8" marker-end="url(#a)" />
+<text x="467" y="43" text-anchor="middle" fill="#9a9a9a" font-size="14">made from</text>
+<line x1="595" y1="76" x2="595" y2="188" stroke="#9a9a9a" stroke-width="1.8" marker-end="url(#a)" />
+<text x="583" y="137" text-anchor="end" fill="#9a9a9a" font-size="14">is a kind of</text>
+<line x1="150" y1="213" x2="528" y2="213" stroke="#9a9a9a" stroke-width="1.8" marker-end="url(#a)" />
+<text x="339" y="203" text-anchor="middle" fill="#9a9a9a" font-size="14">avoids</text>
+<line x1="85" y1="76" x2="85" y2="188" stroke="#8db8e8" stroke-width="1.8" marker-end="url(#b)" stroke-dasharray="6 5"/>
+<text x="97" y="137" text-anchor="start" fill="#8db8e8" font-size="14">unsuitable for</text>
+<line x1="20" y1="282" x2="56" y2="282" stroke="#9a9a9a" stroke-width="1.8"/><text x="66" y="287" text-anchor="start" fill="#9a9a9a" font-size="14">stated fact</text>
+<line x1="180" y1="282" x2="216" y2="282" stroke="#8db8e8" stroke-width="1.8" stroke-dasharray="6 5"/><text x="226" y="287" text-anchor="start" fill="#8db8e8" font-size="14">worked out by the rules</text>
+</svg>

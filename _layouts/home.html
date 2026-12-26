@@ -12,11 +12,11 @@ layout: default
   <li>
     <span class="date">{{ post.date | date: "%-d %b %Y" }}</span>
     <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    {%- assign children = site.posts | where: "parent", post.slug -%}
+    {%- assign children = site.posts | where: "parent", post.slug | sort: "date" -%}
     {%- if children.size > 0 %}
     <ul class="sub-posts">
       {%- for child in children %}
-      <li><a href="{{ child.url | relative_url }}">{{ child.title }}</a></li>
+      <li><a href="{{ child.url | relative_url }}">{{ child.short_title | default: child.title }}</a></li>
       {%- endfor %}
     </ul>
     {%- endif %}

@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "How to build intelligent systems, Part 2: finding a plan"
+short_title: "Part 2: finding a plan"
+parent: understanding-fundamentals-of-intelligent-system
 date: 2026-12-26 19:31:00 +0530
 description: "Search finds a path, planning finds the steps, optimisation finds the best option. One delivery van explains all three, and what goes wrong."
 image: /assets/images/intelligent-systems-part-2/social.png

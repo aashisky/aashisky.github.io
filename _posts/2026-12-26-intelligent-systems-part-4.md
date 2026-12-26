@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "How to build intelligent systems, Part 4: uncertainty and ML"
+short_title: "Part 4: uncertainty and ML"
+parent: understanding-fundamentals-of-intelligent-system
 date: 2026-12-26 19:33:00 +0530
 description: "Machines handle uncertainty by turning belief into probability, and learn by adjusting those probabilities to fit data. Bayes to neural networks, explained."
 image: /assets/images/intelligent-systems-part-4/social.png

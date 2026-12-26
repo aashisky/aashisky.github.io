@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "How to build intelligent systems, Part 3: symbolic AI"
+short_title: "Part 3: symbolic AI"
+parent: understanding-fundamentals-of-intelligent-system
 date: 2026-12-26 19:32:00 +0530
 description: "Symbolic AI stores facts and rules, then works out new facts from them. How logic, ontologies and knowledge graphs do it, and where they break."
 image: /assets/images/intelligent-systems-part-3/social.png

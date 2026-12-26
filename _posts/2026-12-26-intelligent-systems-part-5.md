@@ -1,6 +1,8 @@
 ---
 layout: post
 title: "How to build intelligent systems, Part 5: neurosymbolic AI"
+short_title: "Part 5: neurosymbolic AI"
+parent: understanding-fundamentals-of-intelligent-system
 date: 2026-12-26 19:34:00 +0530
 description: "Neurosymbolic AI joins neural networks that learn with symbolic rules we can check. How the designs work, what's unsolved, and how to keep them safe."
 image: /assets/images/intelligent-systems-part-5/social.png

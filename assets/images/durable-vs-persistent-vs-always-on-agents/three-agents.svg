@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 314" role="img" font-family="-apple-system, 'Segoe UI', Roboto, Arial, sans-serif">
+<title>Durable, persistent and always-on agents compared</title>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L8 4L0 8z" fill="#9a9a9a"/></marker></defs>
+<rect width="680" height="314" fill="#161616"/>
+<text x="0" y="20" font-size="16" fill="#9a9a9a"><tspan fill="#f0f0f0" font-weight="600">Durable.</tspan> A crash doesn't lose the work.</text>
+<rect x="1" y="34" width="112" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="57.0" y="57" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Find</text>
+<text x="57.0" y="77" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">train</text>
+<path d="M117 61H138.5" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="142.5" y="34" width="112" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="198.5" y="57" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Book</text>
+<text x="198.5" y="77" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">train</text>
+<path d="M258.5 61H280.0" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="284.0" y="34" width="112" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="340.0" y="66" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Crash</text>
+<path d="M400.0 61H421.5" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="425.5" y="34" width="112" height="54" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="481.5" y="57" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">Resume at</text>
+<text x="481.5" y="77" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">hotel</text>
+<path d="M541.5 61H563.0" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="567.0" y="34" width="112" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="623.0" y="57" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Send</text>
+<text x="623.0" y="77" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">plan</text>
+<text x="0" y="132" font-size="16" fill="#9a9a9a"><tspan fill="#f0f0f0" font-weight="600">Persistent.</tspan> The next job starts with what it learned.</text>
+<rect x="1" y="146" width="198" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="100.0" y="178" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Trip in January</text>
+<path d="M203 173H237" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="241" y="146" width="198" height="54" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="340.0" y="169" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">Notes: vegetarian,</text>
+<text x="340.0" y="189" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">lower berth</text>
+<path d="M443 173H477" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="481" y="146" width="198" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="580.0" y="178" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Trip in March</text>
+<text x="0" y="244" font-size="16" fill="#9a9a9a"><tspan fill="#f0f0f0" font-weight="600">Always-on.</tspan> An event wakes it, not you.</text>
+<rect x="1" y="258" width="145" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="73.5" y="290" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Asleep</text>
+<path d="M150 285H174.6" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="178.6" y="258" width="145" height="54" rx="5" fill="#8db8e8" stroke="#8db8e8" stroke-width="1.5"/>
+<text x="251.1" y="281" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">2 am: train</text>
+<text x="251.1" y="301" fill="#161616" font-size="16" text-anchor="middle" font-weight="400">cancelled</text>
+<path d="M327.6 285H352.20000000000005" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="356.2" y="258" width="145" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5"/>
+<text x="428.7" y="281" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Finds options,</text>
+<text x="428.7" y="301" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">messages you</text>
+<path d="M505.2 285H529.8" stroke="#9a9a9a" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="533.8" y="258" width="145" height="54" rx="5" fill="none" stroke="#9a9a9a" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="606.3" y="290" fill="#d4d4d4" font-size="16" text-anchor="middle" font-weight="400">Asleep</text>
+</svg>
